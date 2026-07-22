@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.cache/
+output/*
+!output/.gitkeep
+.venv/
+*.egg-info/
+
+!data/.gitkeep
+!data/internal_asset.csv
+
+data/mapid/*
+!data/mapid/.gitkeep
+
+*.drawio
+*.png
